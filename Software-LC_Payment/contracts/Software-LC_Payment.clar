@@ -76,7 +76,6 @@
     { license-id: uint }
     { next-usage-id: uint }
 )
-
 ;; Revenue tracking
 (define-map developer-revenue
     { developer: principal }
