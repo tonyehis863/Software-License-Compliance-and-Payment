@@ -71,7 +71,6 @@
     { user: principal, software-id: uint }
     { license-id: uint }
 )
-
 ;; Software usage counters
 (define-map software-usage-counters
     { license-id: uint }
