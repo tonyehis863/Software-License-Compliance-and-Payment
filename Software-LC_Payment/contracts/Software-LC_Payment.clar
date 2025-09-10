@@ -369,7 +369,6 @@
         (ok true)
     )
 )
-
 ;; Renew yearly license
 (define-public (renew-yearly-license (license-id uint))
     (let (
