@@ -182,7 +182,6 @@
         (ok license-id)
     )
 )
-
 ;; Purchase monthly license
 (define-public (purchase-monthly-license (software-id uint))
     (let (
