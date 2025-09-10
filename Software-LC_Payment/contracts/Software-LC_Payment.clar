@@ -282,7 +282,6 @@
         (ok license-id)
     )
 )
-
 ;; Record software usage
 (define-public (record-usage (license-id uint) (usage-count uint) (metadata (string-ascii 200)))
     (let (
