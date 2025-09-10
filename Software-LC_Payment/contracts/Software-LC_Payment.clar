@@ -56,7 +56,6 @@
         last-payment: uint
     }
 )
-
 ;; Usage tracking
 (define-map usage-logs
     { license-id: uint, usage-id: uint }
