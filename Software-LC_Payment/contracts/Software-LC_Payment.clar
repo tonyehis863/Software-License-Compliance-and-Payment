@@ -401,7 +401,6 @@
         (ok true)
     )
 )
-
 ;; Developer withdrawal
 (define-public (withdraw-revenue)
     (let (
