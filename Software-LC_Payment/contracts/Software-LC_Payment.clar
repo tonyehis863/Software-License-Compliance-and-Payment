@@ -134,7 +134,6 @@
         (ok software-id)
     )
 )
-
 ;; Purchase usage-based license
 (define-public (purchase-usage-license (software-id uint) (max-usage uint))
     (let (
