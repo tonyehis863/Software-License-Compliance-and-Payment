@@ -337,7 +337,6 @@
         (ok usage-id)
     )
 )
-
 ;; Renew monthly license
 (define-public (renew-monthly-license (license-id uint))
     (let (
