@@ -232,7 +232,6 @@
         (ok license-id)
     )
 )
-
 ;; Purchase yearly license
 (define-public (purchase-yearly-license (software-id uint))
     (let (
